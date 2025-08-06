@@ -1,5 +1,5 @@
 streamlit
 streamlit-chat
-openai
 langchain
 python-dotenv
+openai==0.28
